@@ -32,11 +32,12 @@ import { Candlestick } from "@/components/ui/candlestick"
 export default function Chart() {
   return (
     <Candlestick
-      name="Bitcoin"
-      symbol="BTC-USD"
-      candles={[{ o: 67000, h: 67600, l: 66800, c: 67412, v: 1240 }]}
-      start={Date.UTC(2026, 10, 1)}
-      interval={60 * 60 * 1000}
+      name="Alphabet"
+      symbol="GOOGL"
+      candles={[{ o: 185.1, h: 188.2, l: 184.6, c: 187.65, v: 24600000 }]}
+      start={Date.UTC(2026, 10, 2)}
+      interval={24 * 60 * 60 * 1000}
+      volumeUnit={1}
     />
   )
 }
@@ -48,7 +49,7 @@ It is sized for the bars one screen shows at once. It has no pan, zoom or indica
 
 ## Related components
 
-It is part of [ssych ui](https://ssych.com/library), free MIT components for trading, crypto and finance screens: volume-profile, sma-chart, range-navigator, depth-chart, equity-drawdown. See them together at https://ssych.com/library/s/financial-charts.
+It is part of [ssych ui](https://ssych.com/library), free MIT components for trading and finance screens: volume-profile, sma-chart, range-navigator, depth-chart, equity-drawdown. See them together at https://ssych.com/library/s/financial-charts.
 
 ## License
 
