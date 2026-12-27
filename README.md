@@ -2,7 +2,7 @@
 
 A candlestick chart for React and Tailwind with a volume pane, a magnet crosshair and a live OHLC legend, drawn in plain SVG. MIT, TypeScript, no chart library to install.
 
-![React candlestick chart component](images/07-candlestick.png)
+<img src="images/candlestick.png" width="632" alt="React candlestick chart component: a stock price with volume under it">
 
 **Live demo:** https://ssych.com/library/candlestick
 
@@ -14,15 +14,33 @@ With the shadcn CLI, into any React project that uses Tailwind:
 npx shadcn@latest add @ssych/candlestick
 ```
 
-The source lands in your project and is yours to change. Or copy the files by hand:
+The source lands in your project and is yours to change.
 
-- `components/ui/candlestick.tsx`
-- `components/ui/use-width.ts`
-- `components/ui/chart-measure.tsx`
-- `components/ui/chart-overlay.tsx`
-- `lib/utils.ts`
+### Copy by hand
 
-and install `clsx`, `motion`, `tailwind-merge`.
+1. Copy these files into your project:
+
+   - `components/ui/candlestick.tsx`
+   - `components/ui/use-width.ts`
+   - `components/ui/chart-measure.tsx`
+   - `components/ui/chart-overlay.tsx`
+   - `lib/utils.ts`
+
+2. Install `clsx`, `motion`, `tailwind-merge`.
+
+3. Add the up and down colours to your CSS, next to your shadcn theme. The CLI does this for you; without them the colours are missing.
+
+```css
+:root {
+  --chart-up: #0e9f61;
+  --chart-down: #e0245e;
+}
+
+.dark {
+  --chart-up: #34c28a;
+  --chart-down: #e06a6a;
+}
+```
 
 ## Use
 
